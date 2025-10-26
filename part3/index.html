@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Part 3 – DOM Manipulation with jQuery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-left">Assignment 7 – Part 3</div>
+  <div class="nav-right">
+    <a href="../index.html">Part 1</a>
+    <a href="../part2/index.html">Part 2</a>
+    <a href="#">Part 3</a>
+    <a href="../part4/index.html">Part 4</a>
+    <a href="../part5/index.html">Part 5</a>
+  </div>
+</nav>
+
+<main>
+
+  <section id="task5">
+    <h2>Task 5. Add &amp; Remove Elements</h2>
+    <ul id="itemList">
+      <li>First item</li>
+      <li>Second item</li>
+    </ul>
+    <button id="addItem">Add Item</button>
+    <button id="prependItem">Prepend Item</button>
+    <button id="removeItem">Remove Last</button>
+  </section>
+
+  <hr>
+
+  <section id="task6">
+    <h2>Task 6. Modifying Attributes</h2>
+
+    <img id="mainImage" src="cat1.jpeg" alt="Cat">
+    <br>
+    <button id="changeImg">Change Image</button>
+
+    <p>
+      Visit: <a id="dynamicLink" href="https://www.google.com" target="_blank">Google</a>
+    </p>
+    <button id="changeLink">Change Link</button>
+  </section>
+
+  <hr>
+
+  <section id="task7">
+    <h2>Task 7. Form Interaction</h2>
+    <form id="userForm">
+      <label for="nameInput">Name:</label>
+      <input type="text" id="nameInput" placeholder="Enter your name">
+
+      <label for="emailInput">Email:</label>
+      <input type="email" id="emailInput" placeholder="Enter your email">
+    </form>
+
+    <div id="liveOutput">
+      <p><strong>Live Preview:</strong></p>
+      <p>Name: <span id="namePreview">–</span></p>
+      <p>Email: <span id="emailPreview">–</span></p>
+    </div>
+  </section>
+
+</main>
+
+<script src="../libs/jquery.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
